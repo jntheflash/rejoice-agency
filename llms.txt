@@ -5,7 +5,7 @@
 ## Pages principales
 
 - [Accueil](https://rejoice-agency.fr/): Rejoice : Sophie Merdrignac, intégratrice Odoo certifiée en freelance. ERP sur mesure pour PME : audit, déploiement, formation. Démarrage en 15 jours.
-- [Tarifs Odoo](https://rejoice-agency.fr/tarifs-odoo): Prix des licences Odoo, coût d'intégration et budget réel d'un projet. Le vrai coût d'Odoo expliqué simplement, sans frais cachés, par une intégratrice certifiée.
+- [Tarifs Odoo](https://rejoice-agency.fr/tarifs-odoo): Prix des licences Odoo (grille Odoo 20 : Standard, Personnalisé, utilisateur léger), coût d'intégration et budget réel d'un projet. Le vrai coût d'Odoo expliqué simplement, sans frais cachés, par une intégratrice certifiée.
 
 ## Mes expertises Odoo
 
