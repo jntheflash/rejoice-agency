@@ -62,7 +62,8 @@ Règles visuelles : `dd-dot` colorés sur desktop uniquement ; mobile sans `dd-d
 - **"Prendre RDV"** = liens vers l'ancre `/#rdv` (section RDV de l'accueil). Toujours
   `/#rdv` avec le slash, jamais `#rdv` nu.
 - **"Réserver un créneau"** = liens vers le calendrier externe
-  `calendar.app.google` (footer, boutons de section, fallback). Ne pas réutiliser
+  `calendar.google.com/calendar/appointments/...` (même page que le `data-src` de
+  `#rdvCalendarEmbed` dans `index.html` ; footer, boutons de section, fallback). Ne pas réutiliser
   "Prendre RDV" pour le calendrier. Seule exception tolérée : un lien de prose
   inline (ex. `link-accent`), qui suit la grammaire de la phrase.
 
